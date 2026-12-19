@@ -1,6 +1,6 @@
 # Absolute Continuity of Furstenberg Measures
 
-**Work in progress.** The statements and proofs in this draft may change.
+**Project in progress.** This is currently a joint project between Samuel Kittle and Constantin Kogler on the absolute continuity of Furstenberg measures. The project is a work in progress, and we use this GitHub repository to share our progress publicly and transparently.
 
 ## Manuscript
 
